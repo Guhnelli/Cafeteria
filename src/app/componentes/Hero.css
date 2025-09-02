@@ -1,0 +1,58 @@
+.hero-section{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 700px;
+    background-image: url('/fundo.png');
+    background-size:100% 100%;
+    
+    
+}
+
+.hero-text{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 0;
+    width: 50%;
+    min-width: 320px;
+    padding-left: 100px;
+}
+
+.hero-title{
+    font-size: 3rem;
+    font-weight: 300;
+    color: #3B2818;
+}
+
+.hero-subtitle{
+    font-size: 3rem;
+    color: #3B2818;
+    font-family: "Pacifio", cursive;
+}
+
+.hero-phrase{
+    color: #9D4C0B;
+    font-size: 2rem;
+    font-weight: bold;
+    margin-top: 1rem;
+    max-width: 500px;
+}
+
+.hero-description{
+    display: block;
+    font-size: 1.6rem;
+    color: #9D4C0B;
+    margin-top: 0.5rem;
+}
+
+.hero-img{
+    display: flex;
+    width: 30%;
+    padding: 30px;
+    margin-top: 10px;
+}
+
+.hero-img img{
+    width: 500px;
+}
